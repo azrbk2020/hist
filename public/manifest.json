@@ -1,0 +1,25 @@
+{
+  "name": "История России: 30 минут",
+  "short_name": "История России",
+  "description": "Ежедневные карточки ключевых событий истории России",
+  "start_url": "/hist/",
+  "scope": "/hist/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f8f5f0",
+  "theme_color": "#1e293b",
+  "icons": [
+    {
+      "src": "/hist/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/hist/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
