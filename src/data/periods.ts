@@ -1,0 +1,182 @@
+import { EventCategory, HistoricalPeriod, PeriodId } from '../types/history';
+
+export const HISTORICAL_PERIODS: HistoricalPeriod[] = [
+  {
+    id: 'ancient_rus',
+    name: 'Древняя Русь',
+    shortName: 'Древняя Русь',
+    yearsLabel: '862–1132',
+    startYear: 862,
+    endYear: 1132,
+  },
+  {
+    id: 'fragmentation_mongols',
+    name: 'Раздробленность и монгольское нашествие',
+    shortName: 'Раздробленность и Орда',
+    yearsLabel: '1132–1325',
+    startYear: 1132,
+    endYear: 1325,
+  },
+  {
+    id: 'muscovy_unification',
+    name: 'Объединение русских земель и Московское государство',
+    shortName: 'Московское государство',
+    yearsLabel: '1325–1533',
+    startYear: 1325,
+    endYear: 1533,
+  },
+  {
+    id: 'ivan_terrible',
+    name: 'Правление Ивана Грозного',
+    shortName: 'Иван Грозный',
+    yearsLabel: '1533–1584',
+    startYear: 1533,
+    endYear: 1584,
+  },
+  {
+    id: 'time_of_troubles',
+    name: 'Смутное время',
+    shortName: 'Смутное время',
+    yearsLabel: '1584–1613',
+    startYear: 1584,
+    endYear: 1613,
+  },
+  {
+    id: 'romanovs_17c',
+    name: 'Династия Романовых (XVII век)',
+    shortName: 'Романовы, XVII век',
+    yearsLabel: '1613–1682',
+    startYear: 1613,
+    endYear: 1682,
+  },
+  {
+    id: 'peter_the_great',
+    name: 'Эпоха Петра I',
+    shortName: 'Эпоха Петра I',
+    yearsLabel: '1682–1725',
+    startYear: 1682,
+    endYear: 1725,
+  },
+  {
+    id: 'palace_coups',
+    name: 'Дворцовые перевороты',
+    shortName: 'Дворцовые перевороты',
+    yearsLabel: '1725–1762',
+    startYear: 1725,
+    endYear: 1762,
+  },
+  {
+    id: 'catherine_the_great',
+    name: 'Правление Екатерины II',
+    shortName: 'Екатерина II',
+    yearsLabel: '1762–1796',
+    startYear: 1762,
+    endYear: 1796,
+  },
+  {
+    id: 'nineteenth_century',
+    name: 'XIX век: Павел I, Александр I, Николай I',
+    shortName: 'XIX век (1796–1855)',
+    yearsLabel: '1796–1855',
+    startYear: 1796,
+    endYear: 1855,
+  },
+  {
+    id: 'alexander_ii_reforms',
+    name: 'Реформы Александра II',
+    shortName: 'Реформы Александра II',
+    yearsLabel: '1855–1881',
+    startYear: 1855,
+    endYear: 1881,
+  },
+  {
+    id: 'alexander_iii',
+    name: 'Правление Александра III',
+    shortName: 'Александр III',
+    yearsLabel: '1881–1894',
+    startYear: 1881,
+    endYear: 1894,
+  },
+  {
+    id: 'nicholas_ii_1905',
+    name: 'Николай II и революция 1905 года',
+    shortName: 'Николай II и 1905 год',
+    yearsLabel: '1894–1916',
+    startYear: 1894,
+    endYear: 1916,
+  },
+  {
+    id: 'revolutions_1917',
+    name: 'Революции 1917 года',
+    shortName: 'Революции 1917 года',
+    yearsLabel: '1917',
+    startYear: 1917,
+    endYear: 1917,
+  },
+  {
+    id: 'civil_war',
+    name: 'Гражданская война',
+    shortName: 'Гражданская война',
+    yearsLabel: '1917–1922',
+    startYear: 1917,
+    endYear: 1922,
+  },
+  {
+    id: 'ussr_interwar',
+    name: 'СССР (1922–1941)',
+    shortName: 'СССР (1922–1941)',
+    yearsLabel: '1922–1941',
+    startYear: 1922,
+    endYear: 1941,
+  },
+  {
+    id: 'great_patriotic_war',
+    name: 'Великая Отечественная война',
+    shortName: 'Великая Отечественная',
+    yearsLabel: '1941–1945',
+    startYear: 1941,
+    endYear: 1945,
+  },
+  {
+    id: 'postwar_ussr',
+    name: 'Послевоенный СССР',
+    shortName: 'Послевоенный СССР',
+    yearsLabel: '1945–1985',
+    startYear: 1945,
+    endYear: 1985,
+  },
+  {
+    id: 'perestroika_collapse',
+    name: 'Перестройка и распад СССР',
+    shortName: 'Перестройка и распад',
+    yearsLabel: '1985–1991',
+    startYear: 1985,
+    endYear: 1991,
+  },
+  {
+    id: 'modern_russia',
+    name: 'Современная история России',
+    shortName: 'Современная Россия',
+    yearsLabel: '1991–2024',
+    startYear: 1991,
+    endYear: 2024,
+  },
+];
+
+export const ALL_PERIOD_IDS: PeriodId[] = HISTORICAL_PERIODS.map((p) => p.id);
+
+export const PERIOD_MAP: Record<PeriodId, HistoricalPeriod> = HISTORICAL_PERIODS.reduce(
+  (acc, period) => {
+    acc[period.id] = period;
+    return acc;
+  },
+  {} as Record<PeriodId, HistoricalPeriod>,
+);
+
+export const CATEGORY_LABELS: Record<EventCategory, string> = {
+  politics: 'Политика',
+  military: 'Военная история',
+  social: 'Общество',
+  economy: 'Экономика',
+  culture: 'Культура',
+};
